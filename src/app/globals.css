@@ -1,26 +1,48 @@
 @import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
+@custom-variant dark (&:is(.dark *));
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-primary: #0f4c75;
+  --color-secondary: #3282b8;
+  --color-accent: #bbe1fa;
+  --color-dark: #1b262c;
+
+  --radius-lg: var(--radius);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-sm: calc(var(--radius) - 4px);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+:root {
+  --background: #bbe1fa;
+  --foreground: #1b262c;
+  --card: 0 0% 100%;
+  --card-foreground: #1b262c;
+  --popover: 0 0% 100%;
+  --popover-foreground: #1b262c;
+  --primary: #0f4c75;
+  --primary-foreground: 0 0% 100%;
+  --secondary: #3282b8;
+  --secondary-foreground: 0 0% 100%;
+  --muted: #3282b8;
+  --muted-foreground: 204 15% 30%;
+  --accent: #bbe1fa;
+  --accent-foreground: #1b262c;
+  --destructive: 0 84.2% 60.2%;
+  --destructive-foreground: 0 0% 98%;
+  --border: #3282b8;
+  --input: #3282b8;
+  --ring: #0f4c75;
+  --radius: 0.625rem;
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+.dark {
+  --background: #1b262c;
+  --foreground: #bbe1fa;
+  --primary: #3282b8;
+  --primary-foreground: #1b262c;
 }
